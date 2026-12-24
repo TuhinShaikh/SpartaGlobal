@@ -37,4 +37,3 @@ for (int i = 0; i < limit; i++) {
 - `do { ... } while (condition);`: checks after; the body runs at least once.
 - Make sure the loop update can reach the stopping condition. Set totals to zero before adding to them.
 
-*Source: Week 1 Java notes.*

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Member inheritance class diagram</title>
+  <desc id="desc">BaseballMember extends Member. Member has private names and a full-name method; BaseballMember adds a position and overrides describe.</desc>
+  <defs>
+    <marker id="triangle" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#ffffff" stroke="#345b77" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="900" height="420" fill="#f7f9fc"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Class relationship: Member and BaseballMember</text>
+  <g font-family="Arial, sans-serif" fill="#17324d">
+    <rect x="95" y="105" width="310" height="235" rx="8" fill="#ffffff" stroke="#3678a8" stroke-width="2"/>
+    <rect x="95" y="105" width="310" height="48" rx="8" fill="#e5f1fb"/>
+    <text x="250" y="136" text-anchor="middle" font-size="21" font-weight="700">Member</text>
+    <line x1="95" y1="153" x2="405" y2="153" stroke="#3678a8"/>
+    <text x="120" y="184" font-size="16">- firstName: String</text>
+    <text x="120" y="211" font-size="16">- lastName: String</text>
+    <line x1="95" y1="230" x2="405" y2="230" stroke="#3678a8"/>
+    <text x="120" y="260" font-size="16">+ getFullName(): String</text>
+    <text x="120" y="287" font-size="16">+ describe(): String</text>
+    <rect x="495" y="105" width="310" height="235" rx="8" fill="#ffffff" stroke="#4b8c5a" stroke-width="2"/>
+    <rect x="495" y="105" width="310" height="48" rx="8" fill="#eaf5ed"/>
+    <text x="650" y="136" text-anchor="middle" font-size="21" font-weight="700">BaseballMember</text>
+    <line x1="495" y1="153" x2="805" y2="153" stroke="#4b8c5a"/>
+    <text x="520" y="184" font-size="16">- position: String</text>
+    <line x1="495" y1="230" x2="805" y2="230" stroke="#4b8c5a"/>
+    <text x="520" y="260" font-size="16">+ describe(): String</text>
+    <text x="520" y="287" font-size="14">overrides Member.describe()</text>
+    <path d="M495 215 H430" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#triangle)"/>
+    <text x="460" y="201" text-anchor="middle" font-size="14" fill="#345b77">extends</text>
+  </g>
+</svg>

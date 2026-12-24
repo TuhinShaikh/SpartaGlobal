@@ -20,13 +20,12 @@
 - `while` checks before the body; `do`/`while` checks afterward.
 - Check that the update changes the variable used by the condition, or the loop may never stop.
 
-## Examples from the exercises
+## Examples
 
-- Ticket ages: below 5 = Free; 5–12 = Child; 13–17 = Student; 18–59 = Standard; 60+ = OAP. Tests check the edges, including 12/13 and 59/60.
-- Switch exercise: level 4 → 20; levels 3 and 2 → 50; 1 → 100; 0 → 200; default → 0.
-- BODMAS exercise: square the input, add 101, divide by 7, then subtract 4. Return a `double`. Tests: `0 → 10.429`, `10 → 24.714` (tolerance `0.001`).
-- `sumEvenFive` adds values from 1 through `n` divisible by 2 or 5. Tests include `9 → 25`, `10 → 35`, `22 → 152`; a negative input returns 0.
+- Ticket ages: below 5 = Free; 5–12 = Child; 13–17 = Student; 18–59 = Standard; 60+ = OAP. The important edges include 12/13 and 59/60.
+- Switch: level 4 → 20; 3 or 2 → 50; 1 → 100; 0 → 200; default → 0.
+- BODMAS: square the input, add 101, divide by 7, then subtract 4. Return a `double`. Tests: `0 → 10.429`, `10 → 24.714` (tolerance `0.001`).
+- `sumEvenFive` adds values from 1 through `n` divisible by 2 or 5. Examples: `9 → 25`, `10 → 35`, `22 → 152`; a negative input returns 0.
 
 ![Control-flow choices](figures/control-flow.svg)
 
-*Source: Week 2 Java class material and exercises.*

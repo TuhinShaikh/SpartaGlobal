@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img" aria-labelledby="title desc">
+  <title id="title">Polymorphic call through Member</title>
+  <desc id="desc">A List of Member holds a Member and a BaseballMember. Calling describe through a Member reference invokes the method for each actual object.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#345b77"/>
+    </marker>
+  </defs>
+  <rect width="980" height="430" fill="#f7f9fc"/>
+  <text x="490" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">One shared type, different method behavior</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <rect x="45" y="145" width="210" height="100" rx="12" fill="#e5f1fb" stroke="#3678a8" stroke-width="2"/>
+    <text x="150" y="184" font-size="19" font-weight="700">List&lt;Member&gt;</text>
+    <text x="150" y="214" font-size="15">holds both objects</text>
+    <rect x="355" y="90" width="230" height="95" rx="12" fill="#ffffff" stroke="#3678a8" stroke-width="2"/>
+    <text x="470" y="128" font-size="18" font-weight="700">Member object</text>
+    <text x="470" y="157" font-size="15">describe() → full name</text>
+    <rect x="355" y="245" width="230" height="95" rx="12" fill="#eaf5ed" stroke="#4b8c5a" stroke-width="2"/>
+    <text x="470" y="283" font-size="18" font-weight="700">BaseballMember object</text>
+    <text x="470" y="312" font-size="15">describe() → name + position</text>
+    <path d="M255 175 C300 175 305 138 345 138" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M255 215 C300 215 305 292 345 292" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="700" y="160" width="230" height="105" rx="12" fill="#fff3df" stroke="#bd8732" stroke-width="2"/>
+    <text x="815" y="197" font-size="18" font-weight="700">Loop variable:</text>
+    <text x="815" y="225" font-size="18">Member member</text>
+    <text x="815" y="250" font-size="15">calls member.describe()</text>
+    <path d="M585 138 C635 138 650 180 690 188" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M585 292 C635 292 650 242 690 235" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="490" y="390" font-size="15" fill="#526879">The actual object's class decides which overridden method runs.</text>
+  </g>
+</svg>

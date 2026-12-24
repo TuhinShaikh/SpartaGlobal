@@ -13,4 +13,3 @@ The class used a simplified picture of the **stack** and **heap**:
 
 This is a teaching model, not a promise about the JVM's exact physical storage for every variable or optimization.
 
-*Source: Week 2 Java memory class material and the brief stack/reference note.*

@@ -22,8 +22,7 @@ JSON represents structured data as text. Values can be strings, numbers, boolean
 
 REST is an API design style, not a protocol or another name for CRUD. A REST-style API exposes resources through URIs and uses HTTP methods and status codes. JSON is a common format for the data.
 
-CRUD means Create, Read, Update, Delete. OpenAPI describes paths, operations, parameters, and request/response formats. The class notes mention `curl` and Postman for requests, and Swagger tools for exploring OpenAPI.
+CRUD means Create, Read, Update, Delete. OpenAPI describes paths, operations, parameters, and request/response formats. `curl` and Postman can make requests; Swagger tools can explore OpenAPI descriptions.
 
 ![HTTP request and response](figures/http-request-response.svg)
 
-*Source: Week 1 web/API preview notes.*

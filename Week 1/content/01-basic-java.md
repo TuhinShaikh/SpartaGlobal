@@ -10,6 +10,5 @@ When reading a method, check what goes in and what comes back. The method name a
 
 - A value is stored directly.
 - A reference variable points to an object rather than holding all of its data.
-- The stack/heap explanation is in [Java memory model](../../Week%202/content/09-java-memory-model.md).
+- The stack/heap explanation is in [Java memory model](../../Week%202/content/05-java-memory-model.md).
 
-*Source: Week 1 Java notes.*

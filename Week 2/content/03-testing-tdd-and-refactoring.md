@@ -26,8 +26,6 @@ Refactoring changes the structure without changing what the code does. A bug fix
 - `anotherMethod(x, y)` is specified as `x * y + 1`; tests include `(3, 4) → 13`, `(-3, 5) → -14`, `(0, 5) → 1`.
 - For an expected exception, test the expected type with JUnit's exception assertion; do not make a test pass for any unrelated failure.
 
-These are exercise requirements and test cases, not a claim that the original starter implementations were finished.
-
 ```mermaid
 flowchart LR
     R[Red: failing test] --> G[Green: smallest passing change]
@@ -35,4 +33,3 @@ flowchart LR
     F --> R
 ```
 
-*Source: Week 2 testing class material and Java exercises.*

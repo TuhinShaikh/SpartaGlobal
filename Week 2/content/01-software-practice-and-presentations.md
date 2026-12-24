@@ -1,55 +1,21 @@
-# Week 2 — Software Practice and Presentations
+# Software Practice and Presentations
 
-## Learning objectives
+## Working as a developer
 
-- Describe the roles and communication practices involved in software delivery.
-- Plan a presentation around its audience and purpose.
+- Build depth in a main specialism and breadth in skills that help you work with others (T-shaped development).
+- A PDP is a place to record specific learning goals, what you will do to develop them, and progress.
+- Developers clarify needs, build and test software, refine it, and support delivery. QA works with developers on functional and non-functional quality, including usability, accessibility, and security.
 
-## Key concepts
+## Presenting your work
 
-- A T-shaped developer has depth in one specialism and breadth in collaborative skills.
-- A Personal Development Plan (PDP) records goals, development actions, and progress.
-- STAR structures experience examples: Situation, Task, Action, Result.
+- Start with the audience and purpose. Give each slide one clear takeaway; keep slides consistent and uncluttered.
+- In a project or sprint review, cover the goal, what was delivered, a demonstration, and any important challenges or open questions.
+- Speak with purpose, keep a balanced posture, and move deliberately rather than fidgeting.
 
-## Detailed notes
+## Interviews
 
-- Developers clarify stakeholder needs, build and test software, refine it, and support delivery.
-- QA supports quality with developers. Quality includes usability, accessibility, and security, not only whether a feature works.
-- Make learning goals specific enough to act on and review progress regularly.
-- Decide a presentation's purpose and audience before selecting content.
-- Give each slide a takeaway-message title, keep slides consistent and uncluttered, and close with a clear conclusion.
-- For a project or sprint review, explain the goal, delivered work, demonstrate how it works, and mention challenges or open questions.
-- Keep an interview introduction concise and relevant; support claims with concrete examples rather than filler.
-- The supplied guidance recommends a professional profile in the third person.
-- Deliver with energy and purpose; use balanced posture and deliberate movement rather than distracting fidgeting.
+- Keep an introduction short and relevant (the class guidance suggested about two to three minutes).
+- Use STAR for examples: Situation, Task, Action, Result.
+- The class notes recommend writing a professional profile in the third person.
 
-## Equations and units
-
-Not applicable.
-
-## Worked examples
-
-For an experience question, organize the example as Situation → Task → Action → Result. The course notes suggest a concise introduction of roughly two to three minutes; treat that as training guidance, not a universal interview rule.
-
-## Diagrams
-
-Not required for the supplied material.
-
-## Common mistakes / assumptions
-
-- Do not equate software quality with feature correctness alone.
-- Do not fill slides with detail that obscures the main message.
-
-## Quick revision summary
-
-Understand needs, communicate clearly, and make the audience's takeaway explicit.
-
-## Self-test questions
-
-1. What does T-shaped development combine?
-2. What do the four STAR letters represent?
-3. What should a project review communicate?
-
-## Sources
-
-Summarized from the professional-skills and presentation sections in the original Week 1 notes; assigned to Week 2 per the user's week grouping. The source file was removed as requested.
+*Source: professional-skills notes and Week 2 class material.*

@@ -1,60 +1,18 @@
-# Week 2 — Git and GitHub
+# Git and GitHub
 
-## Learning objectives
+Git keeps local project history. GitHub hosts a remote copy. A commit stays local until it is pushed.
 
-- Distinguish a local Git repository from a GitHub remote.
-- Recall the demonstrated status, commit, and push workflow.
+## Basic flow
 
-## Key concepts
+1. `git status` — check the branch and working tree.
+2. Stage the changes you want to keep.
+3. `git commit -m "message"` — save them in local history.
+4. `git push` — send local commits to the configured remote.
 
-- Git records changes in a local repository.
-- GitHub hosts a remote repository.
-- A commit and a push are separate actions.
+Use `.gitignore` for generated files such as compiled output and local IDE settings. The class also introduced branches, merges, conflicts, and pull requests; the material did not cover a full conflict-resolution workflow.
 
-## Detailed notes
+![Git commit and push](figures/git-local-remote.svg)
 
-- `git status` reports the branch and working-tree state.
-- Stage intended changes, commit them with a useful message, and push local commits to the configured remote.
-- A local commit does not automatically upload anything to GitHub.
-- `.gitignore` excludes generated files and machine-specific settings. The lecture discusses excluding compiled `target` output and IDE-local files.
-- The transcripts introduce branches, merges, conflicts, and pull requests but do not give a complete resolution procedure.
-- The class recommends committing after work is working and tested.
+*Diagram: Commit is local; push updates the remote.*
 
-## Equations and units
-
-Not applicable.
-
-## Worked examples
-
-1. Inspect the working tree with `git status`.
-2. Stage the intended source/configuration changes.
-3. Create a local commit using the demonstrated `git commit -m "..."` form.
-4. Push with `git push` to the configured remote.
-
-The remote URL and branch setup are not included here because they were not preserved as a complete procedure.
-
-## Diagrams
-
-![Local commit and remote push](figures/git-local-remote.svg)
-
-Caption: Generated schematic of the local commit and push distinction described in the lecture.
-
-## Common mistakes / assumptions
-
-- A commit is local; it is not equivalent to a push.
-- Do not version generated build output or local IDE state as shared source.
-- A merge conflict requires resolving competing changes; the course excerpt does not specify a one-size-fits-all resolution.
-
-## Quick revision summary
-
-Check status, stage intended changes, commit locally, then push to the remote.
-
-## Self-test questions
-
-1. What does `git status` report?
-2. What is the difference between a commit and a push?
-3. Why use `.gitignore`?
-
-## Sources
-
-Summarized from the Week 2 Git/GitHub classroom transcripts. The transcripts and `.gitignore` files were removed as requested.
+*Source: Week 2 Git class material.*

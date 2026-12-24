@@ -1,125 +1,119 @@
-# OOP
+# OOP — Fantasy Football Example
 
-Object-oriented programming (OOP) is useful when a program has things with **state** (data) and **behaviour** (what they do). A class describes a kind of thing; an object is one instance of it.
+Imagine a small fantasy football app that keeps a squad of players. This example is only about how to organise the code; it does not try to copy the official Fantasy Premier League rules or scoring.
 
-## The four ideas
+## Start with the difference
 
-- **Encapsulation:** keep fields private and provide methods for the behaviour callers need.
-- **Abstraction:** show the useful operations and hide implementation detail.
-- **Inheritance:** make a specialized class from a more general class.
-- **Polymorphism:** work with different object types through one shared type; each object can provide its own implementation.
+| Pillar | Plain meaning | In the fantasy squad |
+|---|---|---|
+| **Abstraction** | Give the user a simple set of things they can do. | Call `team.addPlayer(...)` without needing to know how the team stores its players. |
+| **Encapsulation** | Keep the object's data under its own control. | The `players` list is private; the rest of the program changes it through methods. |
+| **Inheritance** | Make a more specific type from a general type. | A `Goalkeeper` and a `Midfielder` are both kinds of `Player`. |
+| **Polymorphism** | Call the same method through a shared type and get behaviour for the actual object. | A `Player` list can hold both types; `position()` returns the right position for each one. |
 
-## A small example
+![Abstraction: a simple team interface](figures/fantasy-abstraction.svg)
 
-Save this as `OopDemo.java` if you want to try it in your own Java project. `OopDemo` is the only public class; the other two classes are in the same file for this compact example.
+*Abstraction is the simple set of operations the rest of the program uses.*
+
+![Encapsulation: team data stays inside the team](figures/fantasy-encapsulation.svg)
+
+*Encapsulation keeps the player list private and controls how it changes.*
+
+![Inheritance: specific player types share Player](figures/fantasy-inheritance.svg)
+
+*Inheritance captures the “Goalkeeper is a Player” relationship.*
+
+![Polymorphism: same call, type-specific result](figures/fantasy-polymorphism.svg)
+
+*Polymorphism lets the same `position()` call behave according to the actual player type.*
+
+## A small Java example
+
+This fits in one file called `FantasyExample.java`. Only `FantasyExample` is public; the other classes are package-private so they can sit beside it in this short example.
 
 ```java
 import java.util.ArrayList;
 import java.util.List;
 
-class Member {
-    private final String firstName; // Private fields keep the object's data controlled here.
-    private final String lastName;
+abstract class Player {
+    private final String name; // Each player keeps its own name.
 
-    Member(String firstName, String lastName) {
-        if (firstName == null || firstName.isBlank()) {
-            throw new IllegalArgumentException("First name is required");
+    Player(String name) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("Player name is required");
         }
-        if (lastName == null || lastName.isBlank()) {
-            throw new IllegalArgumentException("Last name is required");
-        }
-
-        this.firstName = firstName; // "this" means the field belonging to this object.
-        this.lastName = lastName;
+        this.name = name;
     }
 
-    String getFullName() {
-        return firstName + " " + lastName; // Callers get useful behaviour, not direct field access.
+    public String getName() {
+        return name; // Other classes can read the name, but cannot replace the field.
     }
 
-    String describe() {
-        return getFullName(); // Subclasses can provide a more specific description.
-    }
+    public abstract String position(); // Every specific player type supplies its own answer.
 }
 
-class BaseballMember extends Member {
-    private final String position;
-
-    BaseballMember(String firstName, String lastName, String position) {
-        super(firstName, lastName); // Initialize the Member part first.
-        if (position == null || position.isBlank()) {
-            throw new IllegalArgumentException("Position is required");
-        }
-        this.position = position;
+class Goalkeeper extends Player {
+    Goalkeeper(String name) {
+        super(name); // Run Player's constructor to set and check the shared name.
     }
 
     @Override
-    String describe() {
-        return super.describe() + " - " + position; // Add baseball-specific detail.
+    public String position() {
+        return "Goalkeeper"; // Goalkeeper's version of the shared method.
     }
 }
 
-public class OopDemo {
-    public static void main(String[] args) {
-        List<Member> members = new ArrayList<>();
-        members.add(new Member("Asha", "Khan"));
-        members.add(new BaseballMember("Sam", "Lee", "Pitcher"));
+class Midfielder extends Player {
+    Midfielder(String name) {
+        super(name);
+    }
 
-        for (Member member : members) {
-            // Java calls the describe() version for the object's actual class.
-            System.out.println(member.describe());
+    @Override
+    public String position() {
+        return "Midfielder"; // Same method name, different implementation.
+    }
+}
+
+class FantasyTeam {
+    private final List<Player> players = new ArrayList<>(); // The list is private to the team.
+
+    public void addPlayer(Player player) {
+        if (player == null) {
+            throw new IllegalArgumentException("Player cannot be null");
         }
+        players.add(player); // Callers add through this method instead of editing the list.
+    }
+
+    public void printSquad() {
+        for (Player player : players) { // Each item is handled through the shared Player type.
+            System.out.println(player.getName() + " - " + player.position());
+            // Java calls Goalkeeper.position() or Midfielder.position() for the actual object.
+        }
+    }
+}
+
+public class FantasyExample {
+    public static void main(String[] args) {
+        FantasyTeam team = new FantasyTeam();
+        team.addPlayer(new Goalkeeper("Alex"));
+        team.addPlayer(new Midfielder("Jamie"));
+        team.printSquad();
     }
 }
 ```
 
-`BaseballMember` **is a** `Member`, so it can go into a `List<Member>`. The loop only needs to know that every item is a `Member`; the overridden `describe()` method supplies the right output for each object. This is polymorphism.
+`Player` holds the shared name and requires every concrete player type to provide `position()`. `FantasyTeam` exposes `addPlayer()` and `printSquad()` instead of exposing its list. In the loop, `player` is declared as `Player`, but Java still calls the implementation for the object's real type. That's the key idea behind polymorphism.
 
-Invalid constructor input throws `IllegalArgumentException`. In a project, write a unit test for valid input and for each invalid-input rule.
+The exception checks keep invalid values out of the objects. In a real project, tests would check normal construction and the invalid cases too.
 
-## When OOP helps
+## When OOP fits — and when it doesn't
 
-- The program models several kinds of thing, each with its own data and behaviour.
-- Objects need to keep their state consistent.
-- Several related types share a contract, but behave differently.
+OOP is useful when the program has things with data and behaviour that belong together, especially when there are a few related kinds of thing. A player has a name and a position; a team keeps and works with players.
 
-## When to keep it simpler
+It is not necessary to make a class for every noun. A one-off calculation with no state may just be a method. Inheritance is a good fit when one type really is a more specific kind of another; it is a poor fit when it is being used only to share a few lines of code. If two unrelated types need the same behaviour, an interface may be clearer.
 
-- A one-off calculation with no meaningful state may just need a method.
-- Do not make a class for every noun in a description.
-- Do not use inheritance only to reuse a few lines. Use it when the subclass really is a kind of the parent and can be used wherever the parent is expected.
-- If types share behaviour but are not the same kind of thing, an interface may fit better than a superclass.
+## How this connects to the project brief
 
-## Abstract classes and interfaces
+The brief asks for a small scenario, inheritance and polymorphism, exceptions for invalid method input, and unit tests. It also asks for a runnable `main` method rather than console prompts, plus a README with a project overview, class diagram, run instructions, and possible next steps.
 
-- An **abstract class** cannot be instantiated directly. It can hold shared fields and implemented methods; a concrete subclass must implement its inherited abstract methods.
-- An **interface** describes operations a class agrees to provide. A class can implement multiple interfaces but has one direct superclass.
-- Use an abstract class when related classes share state or implementation. Use an interface for a behaviour shared by different kinds of class.
-
-## Equality and collections
-
-- `==` on object references checks whether two variables point to the same object.
-- By default, `Object.equals()` has identity behaviour. Override `equals()` when the class needs value-based equality.
-- If `equals()` is overridden, override `hashCode()` too: equal objects must have equal hash codes. The reverse is not guaranteed; collisions can happen.
-- A collection typed to a parent, such as `List<Member>`, can hold that type and its subclasses.
-
-![Four OOP pillars](figures/oop-pillars.svg)
-
-![Member and BaseballMember class relationship](figures/oop-inheritance.svg)
-
-![Polymorphic method call](figures/oop-polymorphism.svg)
-
-![Quick check for choosing an OOP design](figures/oop-design-check.svg)
-
-## For the Java exercise
-
-1. Pick a small scenario, such as a zoo, club, shop, or game.
-2. Write down what each object knows (fields) and does (methods).
-3. Use inheritance for a real “is a” relationship and show polymorphism by calling an overridden method through the parent type.
-4. Reject invalid method input with an appropriate exception.
-5. Unit-test the behaviours, including invalid input. Keep the demo runnable from `main`; no console prompts are needed.
-6. Add a README with the project overview, a class diagram (UML or Mermaid), run instructions, and a short “next steps” list.
-
-## Quick reminder
-
-Start with the behaviour and data you need. Add classes where they make that behaviour clearer; use inheritance only when the relationship is genuine.
+A fantasy football squad is one possible scenario. The classes above are only a learning example; the actual project code can live in your IntelliJ project.

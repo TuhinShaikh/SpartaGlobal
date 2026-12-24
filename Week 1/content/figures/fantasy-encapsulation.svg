@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="title desc">
+  <title id="title">Encapsulation in a fantasy team</title>
+  <desc id="desc">FantasyTeam owns a private player list. Other code changes it only through the team's methods.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#345b77"/></marker></defs>
+  <rect width="920" height="340" fill="#f7f9fc"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Encapsulation: protect the team's state</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <rect x="55" y="120" width="200" height="90" rx="14" fill="#e5f1fb" stroke="#3678a8" stroke-width="2"/>
+    <text x="155" y="157" font-size="18" font-weight="700">Other code</text><text x="155" y="185" font-size="15">cannot edit list directly</text>
+    <rect x="335" y="80" width="340" height="170" rx="16" fill="#eaf5ed" stroke="#4b8c5a" stroke-width="3"/>
+    <text x="505" y="116" font-size="20" font-weight="700">FantasyTeam</text>
+    <rect x="370" y="135" width="270" height="82" rx="10" fill="#ffffff" stroke="#8eb39a"/>
+    <text x="505" y="165" font-size="16">private List&lt;Player&gt; players</text>
+    <text x="505" y="195" font-size="14">addPlayer(...) changes the list</text>
+    <path d="M265 165 H325" stroke="#345b77" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="460" y="296" font-size="15" fill="#526879">Encapsulation controls access to the data; methods decide how it changes.</text>
+  </g>
+</svg>

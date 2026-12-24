@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-labelledby="title desc">
+  <title id="title">Inheritance for fantasy football player types</title>
+  <desc id="desc">Goalkeeper and Midfielder extend the abstract Player type and implement its position method.</desc>
+  <defs><marker id="triangle" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1 L11 6 L1 11 Z" fill="#fff" stroke="#345b77" stroke-width="1.5"/></marker></defs>
+  <rect width="900" height="400" fill="#f7f9fc"/>
+  <text x="450" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Inheritance: “is a” relationship</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <rect x="305" y="78" width="290" height="110" rx="12" fill="#e5f1fb" stroke="#3678a8" stroke-width="2"/>
+    <text x="450" y="113" font-size="20" font-weight="700">abstract Player</text>
+    <text x="450" y="144" font-size="15">shared name</text><text x="450" y="168" font-size="15">position() to be implemented</text>
+    <rect x="95" y="270" width="270" height="78" rx="12" fill="#eaf5ed" stroke="#4b8c5a" stroke-width="2"/>
+    <text x="230" y="317" font-size="19" font-weight="700">Goalkeeper extends Player</text>
+    <rect x="535" y="270" width="270" height="78" rx="12" fill="#fff3df" stroke="#bd8732" stroke-width="2"/>
+    <text x="670" y="317" font-size="19" font-weight="700">Midfielder extends Player</text>
+    <path d="M230 270 V225 H380 V198" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#triangle)"/>
+    <path d="M670 270 V225 H520 V198" fill="none" stroke="#345b77" stroke-width="2.5" marker-end="url(#triangle)"/>
+  </g>
+  <text x="450" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526879">Both are Players, but each supplies its own position().</text>
+</svg>

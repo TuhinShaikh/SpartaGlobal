@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" role="img" aria-labelledby="title desc">
+  <title id="title">Java control-flow choices</title>
+  <desc id="desc">A condition selects if/else, switch, or ternary. Repeated work can use for, enhanced for, while, or do-while.</desc>
+  <rect width="920" height="380" fill="#f7f9fc"/>
+  <text x="460" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Java control-flow choices</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <rect x="340" y="65" width="240" height="58" rx="12" fill="#e5f1fb" stroke="#3678a8" stroke-width="2"/>
+    <text x="460" y="101" font-size="18" font-weight="700">Choose a path or repeat work</text>
+    <path d="M460 123 V153 M145 153 H775 M145 153 V174 M460 153 V174 M775 153 V174" fill="none" stroke="#345b77" stroke-width="2"/>
+    <rect x="45" y="174" width="200" height="74" rx="12" fill="#eaf5ed" stroke="#4b8c5a" stroke-width="2"/>
+    <text x="145" y="205" font-size="18" font-weight="700">if / else</text>
+    <text x="145" y="229" font-size="14">conditional paths</text>
+    <rect x="360" y="174" width="200" height="74" rx="12" fill="#fff3df" stroke="#bd8732" stroke-width="2"/>
+    <text x="460" y="205" font-size="18" font-weight="700">switch</text>
+    <text x="460" y="229" font-size="14">select among cases</text>
+    <rect x="675" y="174" width="200" height="74" rx="12" fill="#f3eafa" stroke="#8865a6" stroke-width="2"/>
+    <text x="775" y="205" font-size="18" font-weight="700">ternary</text>
+    <text x="775" y="229" font-size="14">choose one of two values</text>
+    <rect x="75" y="285" width="340" height="62" rx="12" fill="#eef2f5" stroke="#73899a" stroke-width="2"/>
+    <text x="245" y="312" font-size="17" font-weight="700">for / enhanced for</text>
+    <text x="245" y="334" font-size="14">counted or item-by-item iteration</text>
+    <rect x="505" y="285" width="340" height="62" rx="12" fill="#eef2f5" stroke="#73899a" stroke-width="2"/>
+    <text x="675" y="312" font-size="17" font-weight="700">while / do-while</text>
+    <text x="675" y="334" font-size="14">pre-test / post-test loops</text>
+  </g>
+</svg>

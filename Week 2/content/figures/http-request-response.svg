@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="350" viewBox="0 0 920 350" role="img" aria-labelledby="title desc">
+  <title id="title">HTTP request and response</title>
+  <desc id="desc">A client sends a request with method, URI, headers and optional body. The server returns status, headers and optional body.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#345b77"/>
+    </marker>
+  </defs>
+  <rect width="920" height="350" fill="#f7f9fc"/>
+  <text x="460" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">HTTP request / response</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="70" y="115" width="205" height="100" rx="14" fill="#e5f1fb" stroke="#3678a8" stroke-width="2"/>
+    <text x="172" y="157" font-size="21" font-weight="700" fill="#17324d">Client</text>
+    <text x="172" y="187" font-size="15" fill="#17324d">sends request</text>
+    <rect x="645" y="115" width="205" height="100" rx="14" fill="#eaf5ed" stroke="#4b8c5a" stroke-width="2"/>
+    <text x="747" y="157" font-size="21" font-weight="700" fill="#17324d">Server</text>
+    <text x="747" y="187" font-size="15" fill="#17324d">sends response</text>
+    <path d="M290 140 H625" stroke="#345b77" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="460" y="126" font-size="15" fill="#345b77">Request: method, URI, headers, optional body</text>
+    <path d="M630 190 H295" stroke="#345b77" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="460" y="226" font-size="15" fill="#345b77">Response: status code, headers, optional body</text>
+    <text x="460" y="292" font-size="15" fill="#526879">HTTP is stateless; applications may use other mechanisms to maintain state.</text>
+  </g>
+</svg>

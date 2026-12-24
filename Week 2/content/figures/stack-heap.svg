@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="390" viewBox="0 0 940 390" role="img" aria-labelledby="title desc">
+  <title id="title">Simplified Java stack and heap teaching model</title>
+  <desc id="desc">A conceptual stack frame contains a primitive value and an object reference; the reference points to an object in the heap.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#345b77"/>
+    </marker>
+  </defs>
+  <rect width="940" height="390" fill="#f7f9fc"/>
+  <text x="470" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Simplified stack/heap teaching model</text>
+  <rect x="55" y="90" width="330" height="235" rx="14" fill="#e5f1fb" stroke="#3678a8" stroke-width="2"/>
+  <text x="220" y="125" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#17324d">Stack frame (conceptual)</text>
+  <rect x="95" y="155" width="250" height="55" rx="8" fill="#ffffff" stroke="#8aa8bd"/>
+  <text x="220" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#17324d">count = 3 (primitive value)</text>
+  <rect x="95" y="235" width="250" height="55" rx="8" fill="#ffffff" stroke="#8aa8bd"/>
+  <text x="220" y="269" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#17324d">memberRef (reference)</text>
+  <rect x="555" y="115" width="330" height="175" rx="14" fill="#eaf5ed" stroke="#4b8c5a" stroke-width="2"/>
+  <text x="720" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#17324d">Heap object (conceptual)</text>
+  <rect x="600" y="175" width="240" height="75" rx="8" fill="#ffffff" stroke="#8eb39a"/>
+  <text x="720" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#17324d">Member object</text>
+  <text x="720" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#17324d">fields and state</text>
+  <path d="M345 262 C430 262 465 215 590 215" fill="none" stroke="#345b77" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="470" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#345b77">reference</text>
+  <text x="470" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#526879">Teaching model only; exact JVM storage is implementation-dependent.</text>
+</svg>
